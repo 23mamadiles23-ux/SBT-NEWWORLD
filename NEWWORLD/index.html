@@ -3,66 +3,41 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SBT · NEWWORLD — Saint-Barthélemy</title>
+<title>SBT · NEWWORLD — Gustavia</title>
 <style>
-body {
-  margin: 0;
-  padding: 24px;
-  background: #0A0B10;
-  color: #F5F2EB;
-  font-family: system-ui, -apple-system, sans-serif;
-}
-.wrap {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-h1 {
-  margin: 0 0 8px;
-  color: #D4AF37;
-  font-size: 1.8rem;
-  letter-spacing: 0.04em;
-}
-.meta {
-  margin-bottom: 20px;
-  color: #B8B2A6;
-  font-size: 0.95rem;
-}
-.carte-box {
-  border: 1px solid #D4AF37;
-  border-radius: 10px;
-  overflow: hidden;
-  background: #11131C;
-}
-.carte-box img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.liens {
-  margin-top: 18px;
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-.liens a {
-  color: #D4AF37;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(212, 175, 55, 0.45);
-  padding-bottom: 2px;
-}
+body{margin:0;padding:24px;background:#0A0B10;color:#F5F2EB;font-family:system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto}
+h1{margin:0 0 6px;color:#D4AF37;font-size:1.8rem}
+.meta{margin-bottom:16px;color:#B8B2A6;font-size:.95rem}
+.tabs{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.tab-btn{background:#11131C;color:#F5F2EB;border:1px solid rgba(212,175,55,.4);padding:8px 16px;border-radius:8px;cursor:pointer}
+.tab-btn.active{background:#D4AF37;color:#0A0B10;font-weight:600}
+.panel{display:none;background:#11131C;border:1px solid rgba(212,175,55,.25);border-radius:10px;padding:16px;margin-bottom:16px}
+.panel.active{display:block}
+.carte-box{border:1px solid #D4AF37;border-radius:10px;overflow:hidden;background:#11131C}
+.carte-box img{display:block;width:100%;height:auto}
 </style>
 </head>
 <body>
 <div class="wrap">
 <h1>SBT · NEWWORLD</h1>
-<div class="meta">Saint-Barthélemy — Relief et 2 954 tracés géographiques</div>
-<div class="carte-box">
-  <img src="./relief_sbh_routes.png" alt="Carte du relief et des routes de Saint-Barthélemy" />
+<div class="meta">Gustavia & Saint-Barthélemy — Relief et 2 954 tracés</div>
+<div class="tabs">
+<button class="tab-btn active" data-tab="reel">En Temps Réel</button>
+<button class="tab-btn" data-tab="passe">Passé</button>
+<button class="tab-btn" data-tab="avenir">À Venir</button>
 </div>
-<div class="liens">
-  <a href="./plan_newworld.md">plan_newworld.md</a>
-  <a href="./notes_newworld.md">notes_newworld.md</a>
+<div id="reel" class="panel active"><strong>En Temps Réel :</strong> Capitainerie de Gustavia, navires, circulation et artisans actifs.</div>
+<div id="passe" class="panel"><strong>Passé :</strong> Archives du port de Gustavia, relief et historique des tracés.</div>
+<div id="avenir" class="panel"><strong>À Venir :</strong> Rendez-vous pour l'avenir et Marché de Noël.</div>
+<div class="carte-box"><img src="./relief_sbh_routes.png" alt="Carte de Saint-Barthélemy" /></div>
 </div>
-</div>
+<script>
+document.querySelectorAll(".tab-btn").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll(".tab-btn,.panel").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");
+document.getElementById(b.dataset.tab).classList.add("active");
+}));
+</script>
 </body>
 </html>
