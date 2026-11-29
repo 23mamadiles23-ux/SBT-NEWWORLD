@@ -1,0 +1,13 @@
+{
+  "project": "SBT",
+  "world": "NEWWORLD",
+  "theme": {
+    "background": "#0E0E12",
+    "accents": [
+      "#D4AF37",
+      "#1ABC9C",
+      "#F8F8F2"
+    ]
+  },
+  "zones": []
+}
