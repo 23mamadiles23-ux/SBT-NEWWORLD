@@ -1,13 +1,59 @@
 {
   "project": "SBT",
   "world": "NEWWORLD",
-  "theme": {
-    "background": "#0E0E12",
-    "accents": [
-      "#D4AF37",
-      "#1ABC9C",
-      "#F8F8F2"
-    ]
+  "map": {
+    "region": "Saint-Barthelemy",
+    "mode": "gps_relief",
+    "elevation_reference": "mnt_st_barth.tif",
+    "max_elevation_m": 285.8
   },
-  "zones": []
+  "theme": {
+    "background": "#0A0B10",
+    "dark_gray": "#181A20",
+    "volcanic_gray": "#22252E",
+    "gold": "#D4AF37",
+    "royal_blue": "#1E3A8A",
+    "royal_blue_bright": "#2563EB",
+    "imperial_red": "#9B111E",
+    "imperial_red_bright": "#C81E32",
+    "light_text_subtle": "#B8C0CC"
+  },
+  "zones": [
+    {
+      "id": "morne_de_vitet",
+      "name": "Morne de Vitet",
+      "lat": 17.899,
+      "lon": -62.806,
+      "elevation_m": 285.8,
+      "color": "#D4AF37",
+      "layer": "relief_summit"
+    },
+    {
+      "id": "gustavia",
+      "name": "Gustavia",
+      "lat": 17.896,
+      "lon": -62.850,
+      "elevation_m": 5.0,
+      "color": "#1E3A8A",
+      "layer": "coast_harbor"
+    },
+    {
+      "id": "grande_saline",
+      "name": "Anse de Grande Saline",
+      "lat": 17.890,
+      "lon": -62.830,
+      "elevation_m": 2.0,
+      "color": "#D4AF37",
+      "layer": "gps_checkpoint"
+    },
+    {
+      "id": "gustaf_iii",
+      "name": "Gustaf III - Saint-Jean",
+      "lat": 17.904,
+      "lon": -62.843,
+      "elevation_m": 15.0,
+      "color": "#9B111E",
+      "layer": "gps_marker"
+    }
+  ]
 }
