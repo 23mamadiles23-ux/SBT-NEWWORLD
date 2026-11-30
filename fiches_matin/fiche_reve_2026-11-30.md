@@ -12,3 +12,6 @@
 - Serveur local actif sur port 8765.
 - Prochaine étape : push Git dès retour du réseau, réflexion nocturne via agent_reve_nuit.py, relecture et correction des fiches le matin.
 
+
+## Notes de relecture
+- [x] Synchronisé sur main
